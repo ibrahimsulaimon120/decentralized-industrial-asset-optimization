@@ -1,12 +1,15 @@
 [project]
 name = "decentralized-industrial-asset-optimization"
-description = ""
-authors = []
+description = "Comprehensive blockchain-based platform for optimizing manufacturing equipment performance and predictive maintenance scheduling"
+authors = ["Industrial Asset Optimization Team"]
 telemetry = true
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
+[contracts.asset-performance-optimizer]
+path = "contracts/asset-performance-optimizer.clar"
+
+[contracts.maintenance-scheduling-coordinator]
+path = "contracts/maintenance-scheduling-coordinator.clar"
 
 [repl.analysis]
 passes = ["check_checker"]
